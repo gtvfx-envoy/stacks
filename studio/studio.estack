@@ -19,9 +19,10 @@ bundles:
   - path: ${ENVOY_STUDIO_BNDLS}/ext/qtshim/2.0.5-envoy.1
 
   # Application bundles
-  - path: ${ENVOY_STUDIO_BNDLS}/gt/krita/wrapper/v0.1.0
+  - path: ${ENVOY_STUDIO_BNDLS}/krita/wrapper/v0.2.0-alpha.1
+  - path: ${ENVOY_STUDIO_BNDLS}/krita/tools/v0.0.0-alpha.1
 
-  - path: ${ENVOY_STUDIO_BNDLS}/gt/unreal/wrapper/v0.1.0
-  - path: ${ENVOY_STUDIO_BNDLS}/gt/unreal/tools/v0.1.0
+  - path: ${ENVOY_STUDIO_BNDLS}/unreal/wrapper/v0.2.0-alpha.1
+  - path: ${ENVOY_STUDIO_BNDLS}/unreal/tools/v0.2.0-alpha.1
 
   # Studio bundles
