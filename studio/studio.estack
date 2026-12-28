@@ -20,7 +20,6 @@ bundles:
 
   # Application bundles
   - path: ${ENVOY_STUDIO_BNDLS}/krita/wrapper/v0.2.0-alpha.1
-  - path: ${ENVOY_STUDIO_BNDLS}/krita/tools/v0.0.0-alpha.1
 
   - path: ${ENVOY_STUDIO_BNDLS}/unreal/wrapper/v0.2.0-alpha.1
   - path: ${ENVOY_STUDIO_BNDLS}/unreal/tools/v0.2.0-alpha.1
